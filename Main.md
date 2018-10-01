@@ -3,8 +3,30 @@
 The library tries to be as similar as possible to the [java/android version of the SymbIoTeSecurity](https://github.com/symbiote-h2020/SymbIoTeSecurity)
 The class SecurityHandler has the same methods with the same names of parameters
 
+# Requirements 
+## Swift
+`swift version >= 3.2`
+`ios deployment target >= 10.0`
 
-# How to make request to API
+## Tools
+`CocoaPods Manager`
+`XCode`
+
+
+# Installation
+SymbIoTeSecurity4iOS is available through CocoaPods. To install it, simply add the following line to Podfile in your workspace:
+
+pod 'SymbioteIosUtils' 
+and run `pod install` command
+
+Note: CocoaPod Manager will automatically install [SymbioteIosUtils](https://github.com/symbiote-h2020/SymbioteIosUtils/wiki) library
+
+
+
+
+# How to use
+
+This library derived from  [SymbIoTeSecurity java library](https://github.com/symbiote-h2020/SymbIoTeSecurity)
 
 [home token](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/HomeToken)
 
