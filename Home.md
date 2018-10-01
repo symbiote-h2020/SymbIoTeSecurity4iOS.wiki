@@ -60,6 +60,10 @@ This is the main class to refer when accessing SymbIoTe API.
 
 [login](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/login)
 
-# Step-by-step usage
+# Step-by-step usage examples
+
+The fully working application can be found [SymbioteApp](https://github.com/symbiote-h2020/SSP-iOS)
+
+[Getting observations list with security token](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/gettingObservations)
 
 [home token](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/HomeToken)
