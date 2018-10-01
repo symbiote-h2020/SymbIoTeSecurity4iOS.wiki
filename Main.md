@@ -35,8 +35,3 @@ The structure and syntax of Swift is completely different than java syntax, neve
 Therefore one can check [SymbIoTeSecurity java library documentation](https://github.com/symbiote-h2020/SymbIoTeSecurity) for deeper understanding of security protocols used in the SymbIoTe project 
 
 
-# How to use
-
-[home token](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/HomeToken)
-
-//TODO .....
