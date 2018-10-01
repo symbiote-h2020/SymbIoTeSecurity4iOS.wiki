@@ -33,7 +33,7 @@ This library is derived from  [SymbIoTeSecurity java library](https://github.com
 The structure and syntax of Swift is completely different than java syntax, nevertheless we put a lot of effort to keep the usage coherent over all platforms. Therefore all the public functions in `SecurityHandler` have the same name (and names of the parameters are the same) and behavior is as similar as possible as in java/android version of the security library.
 
 Therefore one can check [SymbIoTeSecurity java library documentation](https://github.com/symbiote-h2020/SymbIoTeSecurity) for deeper understanding of security protocols used in the SymbIoTe project 
-Also, please forgive us if you are hardcore swift developer and hate java-like code structures and conventions - this is for the integrity sake :-) 
+Also, please forgive us if you are a hardcore swift developer and hate java-like code structures and conventions - this is for the integrity sake :-) 
 
 # Workspace structure
 
@@ -56,7 +56,9 @@ This is the main class to refer when accessing SymbIoTe API.
  
 [getCertificate](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/getCertificate)
 
+[loginAsGuest](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/loginAsGuest)
 
+[login](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/login)
 
 # Step-by-step usage
 
