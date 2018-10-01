@@ -37,6 +37,7 @@ Therefore one can check [SymbIoTeSecurity java library documentation](https://gi
 
 # How to use
 
+[init](/init)
 [home token](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/HomeToken)
 
 //TODO .....
