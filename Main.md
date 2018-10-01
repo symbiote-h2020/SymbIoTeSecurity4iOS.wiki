@@ -28,9 +28,12 @@ Note: CocoaPod Manager will automatically install [SymbioteIosUtils](https://git
 
 
 
-# How to use
+# Functionalities
 
-This library derived from  [SymbIoTeSecurity java library](https://github.com/symbiote-h2020/SymbIoTeSecurity)
+This library is derived from  [SymbIoTeSecurity java library](https://github.com/symbiote-h2020/SymbIoTeSecurity) and [SymbIoTeSecurity for Android](https://github.com/symbiote-h2020/SymbIoTeSecurity4Android) and tries to mimics it functionality as similar as posible 
+
+
+# How to use
 
 [home token](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/HomeToken)
 
