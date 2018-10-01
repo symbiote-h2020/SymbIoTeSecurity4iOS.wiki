@@ -54,6 +54,7 @@ This is the main class to refer when accessing SymbIoTe API.
 
 [getAvailableAams](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/getAvailableAams)
  
+[getCertificate](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/getCertificate)
 
 
 
