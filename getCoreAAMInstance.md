@@ -1,0 +1,1 @@
+Return an object of type `AAM` with info about core AAM
