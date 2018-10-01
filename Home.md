@@ -33,11 +33,24 @@ This library is derived from  [SymbIoTeSecurity java library](https://github.com
 The structure and syntax of Swift is completely different than java syntax, nevertheless we put a lot of effort to keep the usage coherent over all platforms. Therefore all the public functions in `SecurityHandler` have the same name (and names of the parameters are the same) and behavior is as similar as possible as in java/android version of the security library.
 
 Therefore one can check [SymbIoTeSecurity java library documentation](https://github.com/symbiote-h2020/SymbIoTeSecurity) for deeper understanding of security protocols used in the SymbIoTe project 
+Also, please forgive us if you are hardcore swift developer and hate java-like code structures and conventions - this is for the integrity sake :-) 
+
+# Workspace structure
+
+The workspace is made of the pod library itself and `Example` project. 
+The library has typical folders structure for a CocoaPod lib (all classes in the `Classes` sub-folder) 
+The Example project contains a simple app that is using the library and unit tests. 
 
 
-# How to use
+# Structure
 
-[init](/init)
+## SecurityHandler class
+This is the main class to refer when accessing SymbIoTe API.
+
+### public functions overview
+[init](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/init)
+
+[getCoreAAMInstance](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/getCoreAAMInstance)
+
+
 [home token](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/HomeToken)
-
-//TODO .....
