@@ -52,5 +52,11 @@ This is the main class to refer when accessing SymbIoTe API.
 
 [getCoreAAMInstance](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/getCoreAAMInstance)
 
+[getAvailableAams](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/getAvailableAams)
+ 
+
+
+
+# Step-by-step usage
 
 [home token](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/HomeToken)
