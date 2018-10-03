@@ -8,18 +8,12 @@ The call of `public func getCoreResourcesList(_ params: [String:String])` will s
 # Input parameters
 The search parameters must be provided in for of `[String:String]` dictionary.
 The list of possible keys:
-`
-
+```
 Query parameters {
-
          platform_id:           String
-
          platform_name:         String
-
          owner:                 String
-
          name:                  String
-
          id:                    String
          description:           String
          location_name:         String
@@ -29,5 +23,6 @@ Query parameters {
          observed_property:     List<String>
          resource_type: 	String
          should_rank:           Boolean
-}`
+}
+```
 
