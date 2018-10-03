@@ -41,7 +41,7 @@ To demonstrate the usage - this repository contains an Example app, that demonst
 
 [Getting observations results](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/getObservations)
 
-[Actuators]https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/actuators)
+[Actuators](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/actuators)
 
 
 
