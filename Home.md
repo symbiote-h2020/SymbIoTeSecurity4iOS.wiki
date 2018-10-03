@@ -3,6 +3,10 @@
 The library tries to be as similar as possible to the [java/android version of the SymbIoTeSecurity](https://github.com/symbiote-h2020/SymbIoTeSecurity)
 The class SecurityHandler has the same methods with the same names of parameters
 
+# Purpose 
+
+The library allows access to SymbIoTe API from iOS apps
+
 # Requirements 
 ## Swift
 `swift version >= 3.2`
@@ -23,7 +27,19 @@ SymbIoTeSecurity4iOS is available through CocoaPods. To install it, simply add t
 and run 
 `pod install` command
 
+Other option is to clone/download this repository.
+
 Note: CocoaPod Manager will automatically install [SymbioteIosUtils](https://github.com/symbiote-h2020/SymbioteIosUtils/wiki) library.
+
+
+# How to use
+
+The library take care of building http headers and request tokens, etc. so your app can be coded cleanly.
+To demonstrate the usage - this repository contains an Example app, that demonstrate how to call library method.
+
+[Get Resources List](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/getCoreResourcesList)
+
+
 
 
 # Functionalities
@@ -58,12 +74,10 @@ This is the main class to refer when accessing SymbIoTe API.
 
 [loginAsGuest](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/loginAsGuest)
 
-[login](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/login)
 
-# Step-by-step usage examples
 
-The fully working application can be found [SymbioteApp](https://github.com/symbiote-h2020/SSP-iOS)
+# Another usage examples
 
-[Getting observations list with security token](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/gettingObservations)
+The fully working application can be found [SymbioteApp](https://github.com/symbiote-h2020/SSP-iOS) which is an app that combines L1 and L3/L4 resources
 
-[home token](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/HomeToken)
+
