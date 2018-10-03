@@ -37,7 +37,7 @@ Note: CocoaPod Manager will automatically install [SymbioteIosUtils](https://git
 The library take care of building http headers and request tokens, etc. so your app can be coded cleanly.
 To demonstrate the usage - this repository contains an Example app, that demonstrate how to call library method.
 
-[Search resources in the Core](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/getCoreResourcesList)
+[Search resources in the Core](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/Search-for-Core-Resources)
 
 [Getting observations results](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/getObservations)
 
