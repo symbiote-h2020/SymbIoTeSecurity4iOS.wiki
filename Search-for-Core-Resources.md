@@ -38,5 +38,8 @@ will result in a query url: `https://symbiote-open.man.poznan.pl/coreInterface/q
 
 # Result
 
-notification and the result list is in `devicesList` property in form of `SmartDevice` objects
+The method creates an array of `SmartDevice` objects
+`public var devicesList: [SmartDevice] = []`
+The manager keeps this data structures for later use as class public properties. The request is of course asynchronous and other classes are notified about request completed by NotificationCenter
 
+The `SmartDevice` class parse JSON form API and keeps all the data about SmartDevice 
