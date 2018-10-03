@@ -1,7 +1,7 @@
 # Overview
 
 To get observation results from sensors you need to use `ObservationsManager`
-Init the object wit core interface url. By default the url is set to symbiote-open "https://symbiote-open.man.poznan.pl/coreInterface".
+Init the object with core interface url. By default the url is set to symbiote-open "https://symbiote-open.man.poznan.pl/coreInterface".
 
 Than simply call `public func getObservations(forDevice: SmartDevice!)` method.
 The method requests security token, find the address of observation storage and parse JSONs from API. 
