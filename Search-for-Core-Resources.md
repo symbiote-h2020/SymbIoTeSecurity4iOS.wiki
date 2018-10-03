@@ -34,3 +34,9 @@ srm.getCoreResourcesList(params)
 ```
 
 will result in a query url: `https://symbiote-open.man.poznan.pl/coreInterface/query?platformName=OpenIoT&locationName=Vienna`
+
+
+# Result
+
+notification and the result list is in `devicesList` property in form of `SmartDevice` objects
+
