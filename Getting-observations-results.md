@@ -12,7 +12,7 @@ The input parameter is an object of `SmartDevice` class. To get the list of Smar
 
 # Result
 
-The method creates to data containers, a simple array of object type `Observation` and a dictionary where keys are locations of observations:
+The method creates two data containers, a simple array of object type `Observation` and a dictionary where keys are locations of observations:
 ```
     public var currentObservations: [Observation] = [Observation]()
     public var observationsByLocation: [String: [Observation]] = [String: [Observation]]()
