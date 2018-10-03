@@ -19,10 +19,10 @@ Query parameters {
          location_name:         String
          location_lat:          Double
          location_long:         Double
-         max_distance:          Integer
-         observed_property:     List<String>
+         max_distance:          Int
+         observed_property:     [String]
          resource_type: 	String
-         should_rank:           Boolean
+         should_rank:           Bool
 }
 ```
 
