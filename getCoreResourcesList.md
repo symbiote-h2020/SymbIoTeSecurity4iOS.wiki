@@ -33,4 +33,4 @@ let params = ["locationName": "Vienna",
 srm.getCoreResourcesList(params)
 ```
 
-will result in a query url: ``
+will result in a query url: `https://symbiote-open.man.poznan.pl/coreInterface/query?platformName=OpenIoT&locationName=Vienna`
