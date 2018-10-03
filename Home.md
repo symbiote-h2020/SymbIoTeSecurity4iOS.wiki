@@ -5,7 +5,7 @@ The class SecurityHandler has the same methods with the same names of parameters
 
 # Purpose 
 
-The library allows access to SymbIoTe API from iOS apps
+The library allows easy access to SymbIoTe API from iOS apps.
 
 # Requirements 
 ## Swift
