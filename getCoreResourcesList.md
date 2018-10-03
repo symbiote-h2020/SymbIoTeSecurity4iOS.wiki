@@ -26,3 +26,11 @@ Query parameters {
 }
 ```
 
+So for example the following code:
+```
+let params = ["locationName": "Vienna",
+              "platformName": "OpenIoT"]
+srm.getCoreResourcesList(params)
+```
+
+will result in a query url: ``
