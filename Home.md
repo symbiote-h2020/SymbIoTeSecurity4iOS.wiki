@@ -37,7 +37,7 @@ Note: CocoaPod Manager will automatically install [SymbioteIosUtils](https://git
 Knowing SymbIoTe API anyone can build a software (in any programming language) to join the ecosystem.
 However, it is not always easy to remember all the url paths, http headers format and security procedures. 
 To simplify iOS apps development this library was created.   
-The library takes care of building http headers and request tokens, etc. so your app can be coded cleanly.
+The library takes care of building http headers, acquiring request tokens, parsing JSONs from API, etc. so your app can be coded cleanly.
 To demonstrate the usage - this repository contains an Example app, that show how to call library method.
 
 [Search resources in the Core](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/Search-for-Core-Resources)
