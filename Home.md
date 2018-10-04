@@ -44,7 +44,7 @@ To demonstrate the usage - this repository contains an Example app, that show ho
 
 [Getting observations results](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/Getting-observations-results) - getting messured values from a device
 
-[Actuators](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/actuators) - sending command to devices
+[Actuators](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/actuators) - sending commands to devices
 
 
 
