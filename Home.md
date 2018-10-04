@@ -42,9 +42,9 @@ To demonstrate the usage - this repository contains an Example app, that show ho
 
 [Search resources in the Core](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/Search-for-Core-Resources)
 
-[Getting observations results](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/Getting-observations-results)
+[Getting observations results](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/Getting-observations-results) - getting messured values from a device
 
-[Actuators](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/actuators)
+[Actuators](https://github.com/symbiote-h2020/SymbIoTeSecurity4iOS/wiki/actuators) - sending command to devices
 
 
 
